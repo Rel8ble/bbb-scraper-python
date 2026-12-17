@@ -27,7 +27,7 @@ def main() -> None:
         "locations": locations,
         "maxItems": 200,
     })
-    rows = list(client.dataset(run["defaultDatasetId"]).iterate_items())
+    rows = list(client.dataset(run.default_dataset_id).iterate_items())
 
     with open("bbb_leads.csv", "w", newline="", encoding="utf-8") as f:
         writer = csv.DictWriter(f, fieldnames=FIELDS, extrasaction="ignore")

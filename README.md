@@ -16,7 +16,7 @@ It reads BBB's own search data over plain HTTP (no browser, no login, no API key
 ## Quick start (Python)
 
 ```bash
-pip install apify-client
+pip install "apify-client>=3"
 ```
 
 ```python
@@ -31,7 +31,7 @@ run = client.actor("rel8ble/bbb-business-scraper").call(run_input={
     "maxItems": 100,
 })
 
-for biz in client.dataset(run["defaultDatasetId"]).iterate_items():
+for biz in client.dataset(run.default_dataset_id).iterate_items():
     print(biz["name"], "|", biz["rating"], "|", biz["phone"], "|", biz["city"], biz["state"])
 ```
 
