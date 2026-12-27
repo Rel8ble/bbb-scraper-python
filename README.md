@@ -2,7 +2,7 @@
 
 Scrape **bbb.org** business listings with Python, using the [BBB Scraper](https://apify.com/rel8ble/bbb-business-scraper) on Apify. Pass a trade or category ("plumber", "roofing contractors") and a city, ZIP or Canadian postal code; get back one clean JSON row per business: name, categories, BBB letter grade, accreditation, phone, full address, coordinates, service areas, local BBB and profile URL.
 
-> Disclosure: I built this actor; it's a paid tool on Apify ($1.00 per 1,000 businesses).
+> Disclosure: I built this actor; it's a paid tool on Apify ($2.00 per 1,000 businesses).
 
 It reads BBB's own search data over plain HTTP (no browser, no login, no API key). BBB shows at most 225 businesses for any one search; the actor's deep search splits big searches by rating grade, state, category, distance and nearby towns and merges them without duplicates. In testing, `plumber` near Denver (1,954 listed by BBB) returned 1,524 unique business locations in 4 minutes.
 
